@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1761989783 source:d:\iti\oop\labs\binary\main.cpp
+	<iostream>
+
+1762076521 source:d:\iti\oop\labs\lab2\binary\main.cpp
+	<iostream>
+

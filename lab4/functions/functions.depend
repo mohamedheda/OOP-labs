@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1762126754 source:d:\iti\oop\labs\lab4\functions\main.cpp
+	<iostream>
+	<string.h>
+

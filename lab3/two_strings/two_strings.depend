@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1762070159 source:d:\iti\oop\labs\lab3\two_strings\main.cpp
+	<iostream>
+	<string.h>
+

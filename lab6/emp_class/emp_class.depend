@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1762332061 source:d:\iti\oop\labs\lab6\emp_class\main.cpp
+	<iostream>
+	<string.h>
+

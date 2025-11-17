@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1762333160 source:d:\iti\oop\labs\lab6\line_editor\main.cpp
+	<iostream>
+	<windows.h>
+	<conio.h>
+

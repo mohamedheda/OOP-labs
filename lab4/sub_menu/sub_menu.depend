@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1762124757 source:d:\iti\oop\labs\lab4\sub_menu\main.cpp
+	<iostream>
+	<windows.h>
+	<conio.h>
+
